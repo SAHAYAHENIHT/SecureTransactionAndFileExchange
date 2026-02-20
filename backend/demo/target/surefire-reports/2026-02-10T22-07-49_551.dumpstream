@@ -1,0 +1,5 @@
+# Created at 2026-02-10T22:07:49.787
+Boot Manifest-JAR contains absolute paths in classpath 'D:\Henith_Secure_Transactions_And_Fille_Management\backend\demo\target\test-classes'
+Hint: <argLine>-Djdk.net.URLClassPath.disableClassPathURLCheck=true</argLine>
+'other' has different root
+
